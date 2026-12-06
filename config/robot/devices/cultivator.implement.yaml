@@ -1,0 +1,11 @@
+name: cultivator
+launch: []
+configuration:
+  model: cultivator
+  version: mounted
+location:
+  parent_link: "triangle_link"
+  xyz: [0.0, 0.0, 0.0]
+  rpy: [0.0, 1.5707963267948966, 0.0]
+records:
+  joint_states: false

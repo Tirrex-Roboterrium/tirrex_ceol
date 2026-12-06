@@ -13,7 +13,8 @@
 
   <depend>launch</depend>
   <depend>ament_index_python</depend>
-  <depend>tirrex_demo</depend>
+  <depend>tirrex_core</depend>
+  <exec_depend>romea_implement_meta_bringup</exec_depend>
 
   <export>
     <build_type>ament_cmake</build_type>

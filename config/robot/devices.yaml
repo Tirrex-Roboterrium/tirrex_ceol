@@ -10,3 +10,6 @@ septentrio:
 xsens:
   type: imu
   available_mode: all
+cultivator:
+  type: implement
+  available_mode: all
